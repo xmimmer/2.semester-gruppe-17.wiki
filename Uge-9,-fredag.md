@@ -10,7 +10,7 @@ Derefter arbejde vi på vores spørgsmål til EG Team, som vi skulle have klar t
 Tilstede:
 Alle
 
-Lokale:  
+Lokale: Ø20-603-2
 
 Referent: Pierre
 
