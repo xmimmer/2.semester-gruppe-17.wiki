@@ -2,13 +2,17 @@ Logbog uge 9
 
 Fredag d. 01/03-2019
 
-Forberedelse:
+Arbejde:
+Vi startede dagen ud med at sikre os at alle medlemer i gruppen havde adgang til vores github, google drev og discord.
+Derefter arbejde vi på vores spørgsmål til EG Team, som vi skulle have klar til Tirsdag d. 05/03 - 2019, da vi var færdige med det gik vi videre til at arbejde på kravne både funktionelle og ikke-funktionelle krav for vores projekt.
 
 
 Tilstede:
 Alle
 
 Lokale:  
+
+Referent: Pierre
 
 Tidspunkt: 10:00
 
