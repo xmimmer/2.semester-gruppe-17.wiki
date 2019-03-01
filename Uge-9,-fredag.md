@@ -15,6 +15,10 @@ Overvejse af templates
 * Overordnede brugsmønstermodel
 * Detaljeret brugsmønstermodel
 
+### **Forberedelse til tirsdag:**
+* Tilføj ekstra spørgsmål til dokumented hvis vi kommer på flere
+
+
 ### **Tilstede:**
 Alle
 
