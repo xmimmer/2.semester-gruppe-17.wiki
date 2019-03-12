@@ -81,6 +81,11 @@
 
 * Læs op på UML
 
+* Hjemmearbejde
+
+* Inception
+
+* Postersession
 
 ### **Tilstede:**
 Andreas, Thomas, Qadar, Abraham, Steffen og Mads
