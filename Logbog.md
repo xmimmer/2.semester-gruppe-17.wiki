@@ -5,3 +5,5 @@
 * [[Uge 9, fredag]]
 
 * [[Uge 11, tirsdag]]
+
+* [[Uge 11, fredag]]
