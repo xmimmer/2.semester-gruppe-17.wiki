@@ -26,9 +26,13 @@ Når man laver en sprint, så er det for at lave noget kørende kode. Sprint har
 **Scrum master:** Han fortæller ikke hvad alle skal lave, men styrer scrum processen. Scrum masteren skal sørge for at fjærne forhindringerne. Hvis der er en blokering, så er det scrum masteren der har ansvar for at det bliver løst. Det er ikke hans ansvar at løse det, men at det bliver løst på en eller anden måde. Det handler om at afgrænse problemet, og få det ud af verdenen.
 
 **Productowner**: (I virkeligheden er det mega vigtigt at have en productowner) Det er personen der har visionen for produktet. Productowner står for at prioritere i backloggen. Det er productowneren der bestemmer hvad der skal laves, fordi productowneren prioritere hvad der skal laves først, fordi det er productowneren der har visionen. 
+
 **Scrumbut**. "Vi bruger scrum (MEN)" Det er de tinger der skal sorteres fra, eller lign. Vi vælger hvad vi vil bruge, og de ting vi ikke bruger er så scrumbuts. 
 
 Opgaverne er ikke som standard estimeret i backloggen, men det skal de være til sprintloggen når man hiver dem der ind. 
-Sprintloggen skal holde alle de opgaver der skal laves, så man burde selv kunne bestemme hvilke opgaver der skal laves. Der kan være undtagelser, hvis der nu er noget der skal være lavet før man kan lave det, men ellers så kan man selv vælge. 
+Sprintloggen skal holde alle de opgaver der skal laves, så man burde selv kunne bestemme hvilke opgaver der skal laves. 
+Der kan være undtagelser, hvis der nu er noget der skal være lavet før man kan lave det, men ellers så kan man selv vælge. 
+
 (Måden man skaber commitment er ved at vise tillid). 
+
 Scrum masteren giver ikke opgaverne til folk, det er folk selv der skal vælge opgaverne. 
