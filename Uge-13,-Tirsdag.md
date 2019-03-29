@@ -18,7 +18,7 @@ Når vi estimere tid vi skal bruge, så gør det med "T-shirt" skalaen. Small, m
 _Scrum består aller først og fremmest af en Backlog_. (En sprintlog er en backlog for en enkelt sprint).
 Når man laver en sprint, så er det for at lave noget kørende kode. Sprint har fast tidsremme. Man beslutter hvornår sprinten slutter, og det kan ikke flyttes. 
 
-**Retrospektiv **(retro i normal snak). Når man har lavet en sprint, så sætter man sig ned og justere sprinten. Det handler om at finde ud af hvordan man får sprinten til at fungere, hvis man f.eks. ikke nåede at lave det hele i en tidligere sprint. 
+**Retrospektiv** (retro i normal snak). Når man har lavet en sprint, så sætter man sig ned og justere sprinten. Det handler om at finde ud af hvordan man får sprinten til at fungere, hvis man f.eks. ikke nåede at lave det hele i en tidligere sprint. 
 
 **Standup**. (Det kommer vi nok ikke til at bruge). Man siger, hvad har jeg lavet siden sidst, hvad skal jeg lave og hvad er nogle blokeringer jeg har. Det er meningen at den skal gøre at der ikke er noget der bliver tabt, men det er også for at det bliver en fælles commit til det, så man høre hvad andre laver så man er sammen om det. Men der må ikke gives feedback med det samme, det er det der får det til at fuck op, hvis der begynder at blive givet feedback under standuppen. Man skal altid vente til efter standuppen, men man må godt sige man har et forslag til det, man må bare ikke sige forslaget.
 
