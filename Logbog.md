@@ -9,3 +9,5 @@
 * [[Uge 11, fredag]]
 
 * [[Uge 13, Tirsdag]]
+
+* [[Uge 13, Fredag]]
