@@ -1,6 +1,6 @@
 Lokale Ø20-603-2
 
-Tirsdag den 04-04-2019 kl 12.
+Tirsdag den 02-04-2019 kl 12.
 
 Alle er tilstede på nær i dag alle var med Abraham, Mads, Steffen, Qadar, Thomas, Andræs. Vi tror alt mellem blev smidt ud fra deres hus med java spøgelse. 
 
