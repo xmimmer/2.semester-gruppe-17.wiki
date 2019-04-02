@@ -1,6 +1,6 @@
 Lokale Ø20-603-2
 
-Fredag den 20-03-2019 kl 12.
+Fredag den 29-03-2019 kl 12.
 
 Alle er tilstede på nær Mads.
 
