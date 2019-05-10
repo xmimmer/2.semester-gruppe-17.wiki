@@ -14,4 +14,4 @@
 
 * [[Uge 14, tirsdag]]
 
-* [[uge 14, tirsdag]]
+* [[uge 19, tirsdag]]
