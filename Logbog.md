@@ -6,6 +6,8 @@
 
 * [[Uge 10, tirsdag]]
 
+* [[Uge 10, fredag]]
+
 * [[Uge 11, tirsdag]]
 
 * [[Uge 11, fredag]]
