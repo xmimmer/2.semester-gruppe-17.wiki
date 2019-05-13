@@ -4,6 +4,8 @@
 
 * [[Uge 9, fredag]]
 
+* [[Uge 10, ]]tirsdag
+
 * [[Uge 11, tirsdag]]
 
 * [[Uge 11, fredag]]
@@ -16,4 +18,4 @@
 
 * [[Uge 16, tirsdag]]
 
-* [[uge 19 tirsdag]]
+* [[uge 19, tirsdag]]
