@@ -20,4 +20,12 @@
 
 * [[Uge 16, tirsdag]]
 
+* [[Uge 17, tirsdag]]
+
+* [[Uge 17, fredag]]
+
+* [[Uge 18, tirsdag]]
+
+* [[Uge 18, fredag]]
+
 * [[uge 19, tirsdag]]
