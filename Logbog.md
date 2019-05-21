@@ -35,3 +35,5 @@
 * [[uge 20, tirsdag]]
 
 * [[uge 20, fredag]]
+
+* [[uge 21, tirsdag]]
