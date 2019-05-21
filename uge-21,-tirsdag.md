@@ -4,4 +4,6 @@
 
 Gruppen har fået merged kode sammen. Gruppen mangler bare at fin pudse det.
 
+### **Forberedelse til næste gang:**
+
 Planen er nu at komme i fuld gang med rapport skrivningen. Vi har fordelt arbejdsopgaver ud mellem gruppens medlemmer.
